@@ -1,0 +1,60 @@
+{% extends "layout.html" %}
+{% block content %}
+<div class="dashboard-header">
+    <h2 id="welcome-text">{{ ui['welcome_text'].format(user=user or 'Student') }}</h2>
+    <p class="motivational-quote">{{ ui['quote'] }}</p>
+</div>
+
+<div class="stats-container">
+    <div class="stat-card">
+        <div class="stat-icon">📚</div>
+        <div class="stat-info">
+            <h3>{{ sections|length }}</h3>
+            <p>{{ ui.sections_available }}</p>
+        </div>
+    </div>
+    <div class="stat-card">
+        <div class="stat-icon">📊</div>
+        <div class="stat-info">
+            <h3>{{ taken }}</h3>
+            <p>{{ ui.quizzes_taken }}</p>
+        </div>
+    </div>
+    <div class="stat-card">
+        <div class="stat-icon">🎯</div>
+        <div class="stat-info">
+            <h3>75%</h3>
+            <p>{{ ui.overall_progress }}</p>
+        </div>
+    </div>
+</div>
+
+<div class="sections-header">
+    <h3>{{ ui.explore_journey }}</h3>
+    <p>{{ ui.click_section }}</p>
+</div>
+
+<div class="sections-grid">
+    {% for s in sections %}
+    <div class="section-card" data-section-id="{{ s.id }}">
+        <div class="section-icon">📖</div>
+        <h4>{{ s.title }}</h4>
+        <div class="progress-bar">
+            <div class="progress-fill" style="width: 0%;"></div>
+        </div>
+        <p class="progress-text">0% Complete</p>
+        <a href='/section/{{ s.id }}' class="section-link">{{ ui.start_learning }}</a>
+    </div>
+    {% endfor %}
+</div>
+
+{% if role == 'teacher' %}
+<div class="card teacher-tools">
+    <h3>{{ ui.teacher_tools }}</h3>
+    <ul>
+        <li><a href='/teacher_dashboard'>{{ ui.dashboard_add_qa }}</a></li>
+    </ul>
+</div>
+{% endif %}
+
+{% endblock %}

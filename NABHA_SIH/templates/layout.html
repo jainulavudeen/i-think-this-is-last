@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{title}} - Nabha Offline Learning Platform</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+<header>
+  <div class="header-left">
+    <h1>{{title}}</h1>
+    <div class="user-info">{{ ui.logged_in_as }} <b>{{ user or '—' }}</b> {% if role %}(<i>{{ role }}</i>){% endif %}</div>
+  </div>
+  <div>
+    <form method="POST" action="/set_lang" style="display:inline;">
+      <select name="lang" onchange="this.form.submit()">
+        <option value="english" {% if session.get('lang') == 'english' %}selected{% endif %}>English</option>
+        <option value="hindi" {% if session.get('lang') == 'hindi' %}selected{% endif %}>हिंदी</option>
+        <option value="punjabi" {% if session.get('lang') == 'punjabi' %}selected{% endif %}>ਪੰਜਾਬੀ</option>
+      </select>
+    </form>
+    {% if user %}
+      <nav>
+        <a href="/">{{ ui.home }}</a>
+        <a href="/ask">{{ ui.ask_tutor }}</a>
+        <a href="/peer_questions">{{ ui.peer_qa_nav }}</a>
+        <a href="/quiz">{{ ui.take_quiz_nav }}</a>
+        {% if role == 'teacher' %}
+          <a href="/teacher_dashboard">{{ ui.teacher_dashboard_nav }}</a>
+        {% endif %}
+        <a href="/export">{{ ui.export }}</a>
+        <a href="/logout">{{ ui.logout }}</a>
+      </nav>
+    {% else %}
+      <nav>
+        <a href="/login">{{ ui.login_nav }}</a>
+        <a href="/register">{{ ui.register_nav }}</a>
+      </nav>
+    {% endif %}
+  </div>
+</header>
+<div class="main-content">
+{% block content %}{% endblock %}
+</div>
+<footer>
+  <p>{{ ui.footer }}</p>
+</footer>
+</div>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

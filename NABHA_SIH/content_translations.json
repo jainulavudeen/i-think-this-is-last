@@ -1,0 +1,218 @@
+{
+  "english": {
+    "chapters": [
+      {
+        "name": "Photosynthesis",
+        "sections": [
+          {"id": 1, "title": "Introduction", "text": "Photosynthesis is the process by which green plants use sunlight to synthesize foods from carbon dioxide and water. It generally involves the green pigment chlorophyll."},
+          {"id": 2, "title": "Where It Occurs", "text": "Photosynthesis takes place in the chloroplasts of plant cells, mainly in the leaves."},
+          {"id": 3, "title": "Equation", "text": "The simplified equation for photosynthesis is: 6CO2 + 6H2O + light energy -> C6H12O6 + 6O2."}
+        ],
+        "qa": [
+          {"q":"What is photosynthesis?","a":"Photosynthesis is the process by which green plants make food using sunlight, carbon dioxide and water."},
+          {"q":"Where does photosynthesis occur?","a":"Photosynthesis occurs in the chloroplasts of plant cells, especially in the leaves."},
+          {"q":"Write the photosynthesis equation.","a":"6CO2 + 6H2O + light energy -> C6H12O6 + 6O2."}
+        ],
+        "quizzes": [
+          {"id":1,"q":"Photosynthesis occurs in which cell organelle?","opts":["Mitochondria","Chloroplasts","Ribosomes","Nucleus"],"ans":2},
+          {"id":2,"q":"Which pigment is essential for photosynthesis?","opts":["Hemoglobin","Chlorophyll","Keratin","Melanin"],"ans":2}
+        ]
+      },
+      {
+        "name": "Cell Structure",
+        "sections": [
+          {"id": 4, "title": "Introduction to Cells", "text": "Cells are the basic structural and functional units of living organisms. They can be prokaryotic or eukaryotic."},
+          {"id": 5, "title": "Cell Membrane", "text": "The cell membrane is a selectively permeable barrier that surrounds the cell, controlling the movement of substances in and out."},
+          {"id": 6, "title": "Nucleus", "text": "The nucleus contains the cell's genetic material (DNA) and controls cellular activities."}
+        ],
+        "qa": [
+          {"q":"What is a cell?","a":"A cell is the basic structural and functional unit of living organisms."},
+          {"q":"What is the function of the cell membrane?","a":"The cell membrane controls the movement of substances in and out of the cell."},
+          {"q":"What does the nucleus contain?","a":"The nucleus contains the cell's genetic material, DNA."}
+        ],
+        "quizzes": [
+          {"id":3,"q":"Which organelle contains DNA?","opts":["Mitochondria","Ribosomes","Nucleus","Vacuole"],"ans":3},
+          {"id":4,"q":"Cells are classified as prokaryotic or what?","opts":["Eukaryotic","Autotrophic","Heterotrophic","Photosynthetic"],"ans":1}
+        ]
+      },
+      {
+        "name": "Respiration",
+        "sections": [
+          {"id": 7, "title": "Introduction", "text": "Respiration is the process by which cells break down glucose to release energy in the form of ATP."},
+          {"id": 8, "title": "Aerobic Respiration", "text": "Aerobic respiration requires oxygen and produces carbon dioxide and water as byproducts."},
+          {"id": 9, "title": "Anaerobic Respiration", "text": "Anaerobic respiration occurs without oxygen and produces lactic acid or ethanol."}
+        ],
+        "qa": [
+          {"q":"What is respiration?","a":"Respiration is the process by which cells break down glucose to release energy."},
+          {"q":"What is aerobic respiration?","a":"Aerobic respiration requires oxygen and produces CO2 and water."},
+          {"q":"What is anaerobic respiration?","a":"Anaerobic respiration occurs without oxygen, producing lactic acid or ethanol."}
+        ],
+        "quizzes": [
+          {"id":5,"q":"Respiration releases energy in the form of?","opts":["ADP","ATP","DNA","RNA"],"ans":2},
+          {"id":6,"q":"Anaerobic respiration produces?","opts":["Oxygen","Carbon dioxide","Lactic acid","Water"],"ans":3}
+        ]
+      },
+      {
+        "name": "Human Digestive System",
+        "sections": [
+          {"id": 10, "title": "Introduction", "text": "The digestive system breaks down food into nutrients that can be absorbed by the body."},
+          {"id": 11, "title": "Main Organs", "text": "Key organs include the mouth, esophagus, stomach, small intestine, large intestine, and rectum."},
+          {"id": 12, "title": "Enzymes", "text": "Digestive enzymes like amylase, protease, and lipase help break down carbohydrates, proteins, and fats."}
+        ],
+        "qa": [
+          {"q":"What is the function of the digestive system?","a":"The digestive system breaks down food into absorbable nutrients."},
+          {"q":"Name the main organs of the digestive system.","a":"Mouth, esophagus, stomach, small intestine, large intestine, rectum."},
+          {"q":"What do digestive enzymes do?","a":"Digestive enzymes break down carbohydrates, proteins, and fats."}
+        ],
+        "quizzes": [
+          {"id":7,"q":"Where does digestion begin?","opts":["Stomach","Mouth","Small intestine","Large intestine"],"ans":2},
+          {"id":8,"q":"Which enzyme breaks down proteins?","opts":["Amylase","Protease","Lipase","Pepsin"],"ans":2}
+        ]
+      }
+    ]
+  },
+  "hindi": {
+    "chapters": [
+      {
+        "name": "प्रकाश संश्लेषण",
+        "sections": [
+          {"id": 1, "title": "परिचय", "text": "प्रकाश संश्लेषण एक प्रक्रिया है जिसमें हरी पत्तियां सूर्य के प्रकाश का उपयोग करके कार्बन डाइऑक्साइड और पानी से भोजन संश्लेषित करती हैं। इसमें आमतौर पर हरा रंगद्रव्य क्लोरोफिल शामिल होता है।"},
+          {"id": 2, "title": "यह कहाँ होता है", "text": "प्रकाश संश्लेषण पादप कोशिकाओं के क्लोरोप्लास्ट में होता है, मुख्य रूप से पत्तियों में।"},
+          {"id": 3, "title": "समीकरण", "text": "प्रकाश संश्लेषण का सरल समीकरण है: 6CO2 + 6H2O + प्रकाश ऊर्जा -> C6H12O6 + 6O2।"}
+        ],
+        "qa": [
+          {"q":"प्रकाश संश्लेषण क्या है?","a":"प्रकाश संश्लेषण एक प्रक्रिया है जिसमें हरी पत्तियां सूर्य के प्रकाश का उपयोग करके कार्बन डाइऑक्साइड और पानी से भोजन बनाती हैं।"},
+          {"q":"प्रकाश संश्लेषण कहाँ होता है?","a":"प्रकाश संश्लेषण पादप कोशिकाओं के क्लोरोप्लास्ट में होता है, विशेष रूप से पत्तियों में।"},
+          {"q":"प्रकाश संश्लेषण का समीकरण लिखें।","a":"6CO2 + 6H2O + प्रकाश ऊर्जा -> C6H12O6 + 6O2।"}
+        ],
+        "quizzes": [
+          {"id":1,"q":"प्रकाश संश्लेषण किस कोशिका अंग में होता है?","opts":["माइटोकॉन्ड्रिया","क्लोरोप्लास्ट","राइबोसोम","न्यूक्लियस"],"ans":2},
+          {"id":2,"q":"प्रकाश संश्लेषण के लिए कौन सा रंगद्रव्य आवश्यक है?","opts":["हेमोग्लोबिन","क्लोरोफिल","केराटिन","मेलानिन"],"ans":2}
+        ]
+      },
+      {
+        "name": "कोशिका संरचना",
+        "sections": [
+          {"id": 4, "title": "कोशिकाओं का परिचय", "text": "कोशिकाएं जीवित जीवों की मूल संरचनात्मक और कार्यात्मक इकाइयाँ हैं। वे प्रोकैरियोटिक या यूकेरियोटिक हो सकती हैं।"},
+          {"id": 5, "title": "कोशिका झिल्ली", "text": "कोशिका झिल्ली कोशिका को घेरने वाली एक चयनात्मक पारगम्य बाधा है, जो पदार्थों के अंदर और बाहर जाने को नियंत्रित करती है।"},
+          {"id": 6, "title": "न्यूक्लियस", "text": "न्यूक्लियस में कोशिका का आनुवंशिक पदार्थ (DNA) होता है और यह कोशिकीय गतिविधियों को नियंत्रित करता है।"}
+        ],
+        "qa": [
+          {"q":"कोशिका क्या है?","a":"कोशिका जीवित जीवों की मूल संरचनात्मक और कार्यात्मक इकाई है।"},
+          {"q":"कोशिका झिल्ली का कार्य क्या है?","a":"कोशिका झिल्ली पदार्थों के अंदर और बाहर जाने को नियंत्रित करती है।"},
+          {"q":"न्यूक्लियस में क्या होता है?","a":"न्यूक्लियस में कोशिका का आनुवंशिक पदार्थ, DNA होता है।"}
+        ],
+        "quizzes": [
+          {"id":3,"q":"कौन सा अंग DNA रखता है?","opts":["माइटोकॉन्ड्रिया","राइबोसोम","न्यूक्लियस","वैक्यूओल"],"ans":3},
+          {"id":4,"q":"कोशिकाएं प्रोकैरियोटिक या क्या के रूप में वर्गीकृत की जाती हैं?","opts":["यूकेरियोटिक","ऑटोट्रॉफिक","हेटरोट्रॉफिक","प्रकाश संश्लेषण"],"ans":1}
+        ]
+      },
+      {
+        "name": "श्वसन",
+        "sections": [
+          {"id": 7, "title": "परिचय", "text": "श्वसन एक प्रक्रिया है जिसमें कोशिकाएं ग्लूकोज को तोड़कर ATP के रूप में ऊर्जा जारी करती हैं।"},
+          {"id": 8, "title": "वायवीय श्वसन", "text": "वायवीय श्वसन में ऑक्सीजन की आवश्यकता होती है और यह कार्बन डाइऑक्साइड और पानी को उपोत्पाद के रूप में उत्पन्न करता है।"},
+          {"id": 9, "title": "अवायवीय श्वसन", "text": "अवायवीय श्वसन ऑक्सीजन के बिना होता है और यह लैक्टिक एसिड या एथेनॉल उत्पन्न करता है।"}
+        ],
+        "qa": [
+          {"q":"श्वसन क्या है?","a":"श्वसन एक प्रक्रिया है जिसमें कोशिकाएं ग्लूकोज को तोड़कर ऊर्जा जारी करती हैं।"},
+          {"q":"वायवीय श्वसन क्या है?","a":"वायवीय श्वसन ऑक्सीजन की आवश्यकता रखता है और CO2 और पानी उत्पन्न करता है।"},
+          {"q":"अवायवीय श्वसन क्या है?","a":"अवायवीय श्वसन ऑक्सीजन के बिना होता है, लैक्टिक एसिड या एथेनॉल उत्पन्न करता है।"}
+        ],
+        "quizzes": [
+          {"id":5,"q":"श्वसन ऊर्जा किस रूप में जारी करता है?","opts":["ADP","ATP","DNA","RNA"],"ans":2},
+          {"id":6,"q":"अवायवीय श्वसन क्या उत्पन्न करता है?","opts":["ऑक्सीजन","कार्बन डाइऑक्साइड","लैक्टिक एसिड","पानी"],"ans":3}
+        ]
+      },
+      {
+        "name": "मानव पाचन तंत्र",
+        "sections": [
+          {"id": 10, "title": "परिचय", "text": "पाचन तंत्र भोजन को पोषक तत्वों में तोड़ता है जो शरीर द्वारा अवशोषित किए जा सकते हैं।"},
+          {"id": 11, "title": "मुख्य अंग", "text": "मुख्य अंगों में मुंह, ग्रासनली, पेट, छोटी आंत, बड़ी आंत और गुदा शामिल हैं।"},
+          {"id": 12, "title": "एंजाइम", "text": "पाचन एंजाइम जैसे एमाइलेज, प्रोटीज, और लाइपेज कार्बोहाइड्रेट, प्रोटीन और वसा को तोड़ने में मदद करते हैं।"}
+        ],
+        "qa": [
+          {"q":"पाचन तंत्र का कार्य क्या है?","a":"पाचन तंत्र भोजन को अवशोषित पोषक तत्वों में तोड़ता है।"},
+          {"q":"पाचन तंत्र के मुख्य अंगों का नाम बताएं।","a":"मुंह, ग्रासनली, पेट, छोटी आंत, बड़ी आंत, गुदा।"},
+          {"q":"पाचन एंजाइम क्या करते हैं?","a":"पाचन एंजाइम कार्बोहाइड्रेट, प्रोटीन और वसा को तोड़ते हैं।"}
+        ],
+        "quizzes": [
+          {"id":7,"q":"पाचन कहाँ से शुरू होता है?","opts":["पेट","मुंह","छोटी आंत","बड़ी आंत"],"ans":2},
+          {"id":8,"q":"कौन सा एंजाइम प्रोटीन को तोड़ता है?","opts":["एमाइलेज","प्रोटीज","लाइपेज","पेप्सिन"],"ans":2}
+        ]
+      }
+    ]
+  },
+  "punjabi": {
+    "chapters": [
+      {
+        "name": "ਫੋਟੋਸਿੰਥੇਸਿਸ",
+        "sections": [
+          {"id": 1, "title": "ਜਾਣ-ਪਛਾਣ", "text": "ਫੋਟੋਸਿੰਥੇਸਿਸ ਇੱਕ ਪ੍ਰਕਿਰਿਆ ਹੈ ਜਿਸ ਵਿੱਚ ਹਰੀਆਂ ਪੱਤ੍ਰੀਆਂ ਸੂਰਜ ਦੀ ਰੌਸ਼ਨੀ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ ਅਤੇ ਪਾਣੀ ਤੋਂ ਭੋਜਨ ਬਣਾਉਂਦੀਆਂ ਹਨ। ਇਸ ਵਿੱਚ ਆਮ ਤੌਰ 'ਤੇ ਹਰਾ ਰੰਗਦ੍ਰਵ ਚਲੋਰੋਫਿਲ ਸ਼ਾਮਲ ਹੁੰਦਾ ਹੈ।"},
+          {"id": 2, "title": "ਇਹ ਕਿੱਥੇ ਹੁੰਦਾ ਹੈ", "text": "ਫੋਟੋਸਿੰਥੇਸਿਸ ਪੌਦੇ ਦੀਆਂ ਕੋਸ਼ਿਕਾਵਾਂ ਦੇ ਕਲੋਰੋਪਲਾਸਟ ਵਿੱਚ ਹੁੰਦਾ ਹੈ, ਮੁੱਖ ਤੌਰ 'ਤੇ ਪੱਤ੍ਰੀਆਂ ਵਿੱਚ।"},
+          {"id": 3, "title": "ਸਮੀਕਰਨ", "text": "ਫੋਟੋਸਿੰਥੇਸਿਸ ਦਾ ਸਰਲ ਸਮੀਕਰਨ ਹੈ: 6CO2 + 6H2O + ਰੌਸ਼ਨੀ ਊਰਜਾ -> C6H12O6 + 6O2।"}
+        ],
+        "qa": [
+          {"q":"ਫੋਟੋਸਿੰਥੇਸਿਸ ਕੀ ਹੈ?","a":"ਫੋਟੋਸਿੰਥੇਸਿਸ ਇੱਕ ਪ੍ਰਕਿਰਿਆ ਹੈ ਜਿਸ ਵਿੱਚ ਹਰੀਆਂ ਪੱਤ੍ਰੀਆਂ ਸੂਰਜ ਦੀ ਰੌਸ਼ਨੀ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ ਅਤੇ ਪਾਣੀ ਤੋਂ ਭੋਜਨ ਬਣਾਉਂਦੀਆਂ ਹਨ।"},
+          {"q":"ਫੋਟੋਸਿੰਥੇਸਿਸ ਕਿੱਥੇ ਹੁੰਦਾ ਹੈ?","a":"ਫੋਟੋਸਿੰਥੇਸਿਸ ਪੌਦੇ ਦੀਆਂ ਕੋਸ਼ਿਕਾਵਾਂ ਦੇ ਕਲੋਰੋਪਲਾਸਟ ਵਿੱਚ ਹੁੰਦਾ ਹੈ, ਖਾਸ ਤੌਰ 'ਤੇ ਪੱਤ੍ਰੀਆਂ ਵਿੱਚ।"},
+          {"q":"ਫੋਟੋਸਿੰਥੇਸਿਸ ਦਾ ਸਮੀਕਰਨ ਲਿਖੋ।","a":"6CO2 + 6H2O + ਰੌਸ਼ਨੀ ਊਰਜਾ -> C6H12O6 + 6O2।"}
+        ],
+        "quizzes": [
+          {"id":1,"q":"ਫੋਟੋਸਿੰਥੇਸਿਸ ਕਿਸ ਕੋਸ਼ਿਕਾ ਅੰਗ ਵਿੱਚ ਹੁੰਦਾ ਹੈ?","opts":["ਮਾਈਟੋਕੌਂਡਰੀਆ","ਕਲੋਰੋਪਲਾਸਟ","ਰਾਈਬੋਸੋਮ","ਨਿਊਕਲੀਅਸ"],"ans":2},
+          {"id":2,"q":"ਫੋਟੋਸਿੰਥੇਸਿਸ ਲਈ ਕਿਹੜਾ ਰੰਗਦ੍ਰਵ ਲੋੜੀਂਦਾ ਹੈ?","opts":["ਹੀਮੋਗਲੋਬਿਨ","ਕਲੋਰੋਫਿਲ","ਕੇਰਾਟਿਨ","ਮੇਲਾਨਿਨ"],"ans":2}
+        ]
+      },
+      {
+        "name": "ਕੋਸ਼ਿਕਾ ਢਾਂਚਾ",
+        "sections": [
+          {"id": 4, "title": "ਕੋਸ਼ਿਕਾਵਾਂ ਦੀ ਜਾਣ-ਪਛਾਣ", "text": "ਕੋਸ਼ਿਕਾਵਾਂ ਜੀਵਿਤ ਜੀਵਾਂ ਦੀਆਂ ਮੂਲ ਸੰਬੰਧਿਤ ਅਤੇ ਕਾਰਜਸ਼ੀਲ ਇਕਾਈਆਂ ਹਨ। ਉਹ ਪ੍ਰੋਕੈਰੀਓਟਿਕ ਜਾਂ ਯੂਕੈਰੀਓਟਿਕ ਹੋ ਸਕਦੀਆਂ ਹਨ।"},
+          {"id": 5, "title": "ਕੋਸ਼ਿਕਾ ਮੈਂਬਰੇਨ", "text": "ਕੋਸ਼ਿਕਾ ਮੈਂਬਰੇਨ ਕੋਸ਼ਿਕਾ ਨੂੰ ਘੇਰਨ ਵਾਲੀ ਇੱਕ ਚੋਣਵੀਂ ਪਾਰਗਮਨ ਬੈਰੀਅਰ ਹੈ, ਜੋ ਪਦਾਰਥਾਂ ਦੇ ਅੰਦਰ ਅਤੇ ਬਾਹਰ ਜਾਣ ਨੂੰ ਨਿਯੰਤਰਿਤ ਕਰਦੀ ਹੈ।"},
+          {"id": 6, "title": "ਨਿਊਕਲੀਅਸ", "text": "ਨਿਊਕਲੀਅਸ ਵਿੱਚ ਕੋਸ਼ਿਕਾ ਦਾ ਆਨੁਵੰਸ਼ਿਕ ਪਦਾਰਥ (DNA) ਹੁੰਦਾ ਹੈ ਅਤੇ ਇਹ ਕੋਸ਼ਿਕਾ ਦੀਆਂ ਗਤੀਵਿਧੀਆਂ ਨੂੰ ਨਿਯੰਤਰਿਤ ਕਰਦਾ ਹੈ।"}
+        ],
+        "qa": [
+          {"q":"ਕੋਸ਼ਿਕਾ ਕੀ ਹੈ?","a":"ਕੋਸ਼ਿਕਾ ਜੀਵਿਤ ਜੀਵਾਂ ਦੀ ਮੂਲ ਸੰਬੰਧਿਤ ਅਤੇ ਕਾਰਜਸ਼ੀਲ ਇਕਾਈ ਹੈ।"},
+          {"q":"ਕੋਸ਼ਿਕਾ ਮੈਂਬਰੇਨ ਦਾ ਕੰਮ ਕੀ ਹੈ?","a":"ਕੋਸ਼ਿਕਾ ਮੈਂਬਰੇਨ ਪਦਾਰਥਾਂ ਦੇ ਅੰਦਰ ਅਤੇ ਬਾਹਰ ਜਾਣ ਨੂੰ ਨਿਯੰਤਰਿਤ ਕਰਦੀ ਹੈ।"},
+          {"q":"ਨਿਊਕਲੀਅਸ ਵਿੱਚ ਕੀ ਹੁੰਦਾ ਹੈ?","a":"ਨਿਊਕਲੀਅਸ ਵਿੱਚ ਕੋਸ਼ਿਕਾ ਦਾ ਆਨੁਵੰਸ਼ਿਕ ਪਦਾਰਥ, DNA ਹੁੰਦਾ ਹੈ।"}
+        ],
+        "quizzes": [
+          {"id":3,"q":"ਕਿਹੜਾ ਅੰਗ DNA ਰੱਖਦਾ ਹੈ?","opts":["ਮਾਈਟੋਕੌਂਡਰੀਆ","ਰਾਈਬੋਸੋਮ","ਨਿਊਕਲੀਅਸ","ਵੈਕੂਓਲ"],"ans":3},
+          {"id":4,"q":"ਕੋਸ਼ਿਕਾਵਾਂ ਪ੍ਰੋਕੈਰੀਓਟਿਕ ਜਾਂ ਕੀ ਦੇ ਰੂਪ ਵਿੱਚ ਵਰਗੀਕ੍ਰਿਤ ਕੀਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ?","opts":["ਯੂਕੈਰੀਓਟਿਕ","ਆਟੋਟ੍ਰੋਫਿਕ","ਹੈਟਰੋਟ੍ਰੋਫਿਕ","ਫੋਟੋਸਿੰਥੇਸਿਸ"],"ans":1}
+        ]
+      },
+      {
+        "name": "ਸਾਹ",
+        "sections": [
+          {"id": 7, "title": "ਜਾਣ-ਪਛਾਣ", "text": "ਸਾਹ ਇੱਕ ਪ੍ਰਕਿਰਿਆ ਹੈ ਜਿਸ ਵਿੱਚ ਕੋਸ਼ਿਕਾਵਾਂ ਗਲੂਕੋਜ਼ ਨੂੰ ਤੋੜਕੇ ATP ਦੇ ਰੂਪ ਵਿੱਚ ਊਰਜਾ ਜਾਰੀ ਕਰਦੀਆਂ ਹਨ।"},
+          {"id": 8, "title": "ਵਾਯੂਮਈ ਸਾਹ", "text": "ਵਾਯੂਮਈ ਸਾਹ ਵਿੱਚ ਆਕਸੀਜਨ ਦੀ ਲੋੜ ਹੁੰਦੀ ਹੈ ਅਤੇ ਇਹ ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ ਅਤੇ ਪਾਣੀ ਨੂੰ ਉਪੋਤਪਾਦ ਦੇ ਰੂਪ ਵਿੱਚ ਪੈਦਾ ਕਰਦਾ ਹੈ।"},
+          {"id": 9, "title": "ਅਵਾਯੂਮਈ ਸਾਹ", "text": "ਅਵਾਯੂਮਈ ਸਾਹ ਆਕਸੀਜਨ ਤੋਂ ਬਿਨਾਂ ਹੁੰਦੀ ਹੈ ਅਤੇ ਇਹ ਲੈਕਟਿਕ ਐਸਿਡ ਜਾਂ ਇਥੇਨੋਲ ਪੈਦਾ ਕਰਦੀ ਹੈ।"}
+        ],
+        "qa": [
+          {"q":"ਸਾਹ ਕੀ ਹੈ?","a":"ਸਾਹ ਇੱਕ ਪਰਕਿਰਿਆ ਹੈ ਜਿਸ ਵਿੱਚ ਕੋਸ਼ਿਕਾਵਾਂ ਗਲੂਕੋਜ਼ ਨੂੰ ਤੋੜਕੇ ਊਰਜਾ ਜਾਰੀ ਕਰਦੀਆਂ ਹਨ।"},
+          {"q":"ਵਾਯੂਮਈ ਸਾਹ ਕੀ ਹੈ?","a":"ਵਾਯੂਮਈ ਸਾਹ ਆਕਸੀਜਨ ਦੀ ਲੋੜ ਰੱਖਦਾ ਹੈ ਅਤੇ CO2 ਅਤੇ ਪਾਣੀ ਪੈਦਾ ਕਰਦਾ ਹੈ।"},
+          {"q":"ਅਵਾਯੂਮਈ ਸਾਹ ਕੀ ਹੈ?","a":"ਅਵਾਯੂਮਈ ਸਾਹ ਆਕਸੀਜਨ ਤੋਂ ਬਿਨਾਂ ਹੁੰਦੀ ਹੈ, ਲੈਕਟਿਕ ਐਸਿਡ ਜਾਂ ਇਥੇਨੋਲ ਪੈਦਾ ਕਰਦੀ ਹੈ।"}
+        ],
+        "quizzes": [
+          {"id":5,"q":"ਸਾਹ ਊਰਜਾ ਕਿਸ ਰੂਪ ਵਿੱਚ ਜਾਰੀ ਕਰਦਾ ਹੈ?","opts":["ADP","ATP","DNA","RNA"],"ans":2},
+          {"id":6,"q":"ਅਵਾਯੂਮਈ ਸਾਹ ਕੀ ਪੈਦਾ ਕਰਦਾ ਹੈ?","opts":["ਆਕਸੀਜਨ","ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ","ਲੈਕਟਿਕ ਐਸਿਡ","ਪਾਣੀ"],"ans":3}
+        ]
+      },
+      {
+        "name": "ਮਨੁੱਖੀ ਪਾਚਨ ਸਿਸਟਮ",
+        "sections": [
+          {"id": 10, "title": "ਜਾਣ-ਪਛਾਣ", "text": "ਪਾਚਨ ਸਿਸਟਮ ਭੋਜਨ ਨੂੰ ਪੋਸ਼ਕ ਤੱਤਾਂ ਵਿੱਚ ਤੋੜਦਾ ਹੈ ਜੋ ਸਰੀਰ ਵੱਲ ਅਵਸ਼ੋਸ਼ਿਤ ਹੋ ਸਕਦੇ ਹਨ।"},
+          {"id": 11, "title": "ਮੁੱਖ ਅੰਗ", "text": "ਮੁੱਖ ਅੰਗਾਂ ਵਿੱਚ ਮੂੰਹ, ਗਲਨਾਲੀ, ਪੇਟ, ਛੋਟੀ ਆਂਤ, ਵੱਡੀ ਆਂਤ ਅਤੇ ਗੁਦਾ ਸ਼ਾਮਲ ਹਨ।"},
+          {"id": 12, "title": "ਐਂਜ਼ਾਈਮ", "text": "ਪਾਚਨ ਐਂਜ਼ਾਈਮ ਜਿਵੇਂ ਐਮਾਈਲੇਜ਼, ਪ੍ਰੋਟੀਜ਼, ਅਤੇ ਲਾਈਪੇਜ਼ ਕਾਰਬੋਹਾਈਡਰੇਟ, ਪ੍ਰੋਟੀਨ ਅਤੇ ਚਰਬੀ ਨੂੰ ਤੋੜਨ ਵਿੱਚ ਮਦਦ ਕਰਦੇ ਹਨ।"}
+        ],
+        "qa": [
+          {"q":"ਪਾਚਨ ਸਿਸਟਮ ਦਾ ਕੰਮ ਕੀ ਹੈ?","a":"ਪਾਚਨ ਸਿਸਟਮ ਭੋਜਨ ਨੂੰ ਅਵਸ਼ੋਸ਼ਣ ਯੋਗ ਪੋਸ਼ਕ ਤੱਤਾਂ ਵਿੱਚ ਤੋੜਦਾ ਹੈ।"},
+          {"q":"ਪਾਚਨ ਸਿਸਟਮ ਦੇ ਮੁੱਖ ਅੰਗਾਂ ਦਾ ਨਾਮ ਦੱਸੋ।","a":"ਮੂੰਹ, ਗਲਨਾਲੀ, ਪੇਟ, ਛੋਟੀ ਆਂਤ, ਵੱਡੀ ਆਂਤ, ਗੁਦਾ।"},
+          {"q":"ਪਾਚਨ ਐਂਜ਼ਾਈਮ ਕੀ ਕਰਦੇ ਹਨ?","a":"ਪਾਚਨ ਐਂਜ਼ਾਈਮ ਕਾਰਬੋਹਾਈਡਰੇਟ, ਪ੍ਰੋਟੀਨ ਅਤੇ ਚਰਬੀ ਨੂੰ ਤੋੜਦੇ ਹਨ।"}
+        ],
+        "quizzes": [
+          {"id":7,"q":"ਪਾਚਨ ਕਿੱਥੋਂ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ?","opts":["ਪੇਟ","ਮੂੰਹ","ਛੋਟੀ ਆਂਤ","ਵੱਡੀ ਆਂਤ"],"ans":2},
+          {"id":8,"q":"ਕਿਹੜਾ ਐਂਜ਼ਾਈਮ ਪ੍ਰੋਟੀਨ ਨੂੰ ਤੋੜਦਾ ਹੈ?","opts":["ਐਮਾਈਲੇਜ਼","ਪ੍ਰੋਟੀਜ਼","ਲਾਈਪੇਜ਼","ਪੈਪਸਿਨ"],"ans":2}
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{% extends "layout.html" %}
+{% block content %}
+<div class="card">
+    <h3>{{ ui.create_account }}</h3>
+    {% if error %}
+    <p style='color:red'>{{ error }}</p>
+    {% endif %}
+    <form method="post">
+      <label for="username">{{ ui.username }}</label>
+      <input id="username" name="username" type="text" required/>
+      <label for="password">{{ ui.password }}</label>
+      <input id="password" name="password" type="password" required/>
+      <button type="submit">{{ ui.register_button }}</button>
+    </form>
+    <p class="small">{{ ui.demo_accounts }}</p>
+</div>
+{% endblock %}

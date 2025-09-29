@@ -1,0 +1,25 @@
+{% extends "layout.html" %}
+{% block content %}
+<div class="card">
+    <h3>📖 {{ section.title }}</h3>
+    <div style="line-height: 1.7; font-size: 16px;">
+        {{ section.text }}
+    </div>
+    {% if section.media %}
+        {% set media_list = section.media.split(',') %}
+        {% for media in media_list %}
+            {% if media %}
+                {% set ext = media.rsplit('.', 1)[1].lower() %}
+                {% if ext in ['jpg', 'jpeg', 'png'] %}
+                    <img src="{{ url_for('static', filename='uploads/' + media) }}" alt="{{ media }}" style="max-width: 100%; height: auto; margin: 10px 0;">
+                {% elif ext in ['mp4', 'avi', 'mov', 'wmv', 'flv', 'webm', 'mkv'] %}
+                    <video controls style="max-width: 100%; height: auto; margin: 10px 0;">
+                        <source src="{{ url_for('static', filename='uploads/' + media) }}" type="video/{{ ext }}">
+                        Your browser does not support the video tag.
+                    </video>
+                {% endif %}
+            {% endif %}
+        {% endfor %}
+    {% endif %}
+</div>
+{% endblock %}

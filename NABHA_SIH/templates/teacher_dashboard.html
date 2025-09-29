@@ -1,0 +1,60 @@
+{% extends "layout.html" %}
+{% block content %}
+<div class="card">
+    <h3>{{ ui.class_progress_summary }}</h3>
+    <table>
+        <tr>
+            <th>{{ ui.student }}</th>
+            <th>{{ ui.attempts }}</th>
+            <th>{{ ui.avg_score }}</th>
+        </tr>
+        {% for r in rows %}
+        <tr>
+            <td>{{ r['student'] }}</td>
+            <td>{{ r['attempts'] }}</td>
+            <td>{{ r['avg_score'] | round(2) }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</div>
+<div class="card">
+    <h4>{{ ui.recent_progress }}</h4>
+    <ul>
+        {% for r in raw %}
+        <li>🕒 {{ r['ts'] }} — 👤 {{ r['student'] }} — 📝 Quiz {{ r['quizId'] }} — 🎯 Score {{ r['score'] }}</li>
+        {% endfor %}
+    </ul>
+</div>
+<div class="card">
+    <h4>{{ ui.upload_media }}</h4>
+    <form method="POST" action="{{ url_for('routes.upload_media') }}" enctype="multipart/form-data">
+        <label for="section_id">{{ ui.select_section }}</label>
+        <input type="number" id="section_id" name="section_id" required>
+        <label for="media">{{ ui.choose_files }}</label>
+        <input type="file" id="media" name="media" multiple accept=".jpg,.jpeg,.png,.gif,.bmp,.mp4,.avi,.mov,.wmv,.flv,.webm,.mkv">
+        <button type="submit">{{ ui.upload }}</button>
+    </form>
+</div>
+<div class="card">
+    <h4>{{ ui.add_new_section }}</h4>
+    <form method="POST" action="{{ url_for('routes.add_section') }}" enctype="multipart/form-data">
+        <label for="title">{{ ui.section_title }}</label>
+        <input type="text" id="title" name="title" required>
+        <label for="text">{{ ui.section_text }}</label>
+        <textarea id="text" name="text" required></textarea>
+        <label for="media">{{ ui.choose_files }}</label>
+        <input type="file" id="media" name="media" multiple accept=".jpg,.jpeg,.png,.gif,.bmp,.mp4,.avi,.mov,.wmv,.flv,.webm,.mkv">
+        <button type="submit">{{ ui.add_section }}</button>
+    </form>
+</div>
+<div class="card">
+    <h4>{{ ui.add_qa_pair }}</h4>
+    <form method="POST" action="{{ url_for('routes.add_qa') }}">
+        <label for="question">{{ ui.question }}</label>
+        <input type="text" id="question" name="question" required>
+        <label for="answer">{{ ui.answer }}</label>
+        <textarea id="answer" name="answer" required></textarea>
+        <button type="submit">{{ ui.add_qa }}</button>
+    </form>
+</div>
+{% endblock %}

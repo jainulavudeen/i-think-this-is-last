@@ -1,0 +1,46 @@
+{
+  "progress": [
+    {
+      "id": 1,
+      "quizId": 1,
+      "score": 0,
+      "ts": "2025-09-29T04:57:53.550200",
+      "student": "teacher"
+    },
+    {
+      "id": 2,
+      "quizId": 1,
+      "score": 0,
+      "ts": "2025-09-29T05:22:10.264544",
+      "student": "student1"
+    },
+    {
+      "id": 3,
+      "quizId": 1,
+      "score": 3,
+      "ts": "2025-09-29T10:38:31.711105",
+      "student": "teacher"
+    },
+    {
+      "id": 4,
+      "quizId": 1,
+      "score": 5,
+      "ts": "2025-09-29T10:40:02.009218",
+      "student": "student1"
+    },
+    {
+      "id": 5,
+      "quizId": 1,
+      "score": 5,
+      "ts": "2025-09-29T10:40:50.554021",
+      "student": "student1"
+    },
+    {
+      "id": 6,
+      "quizId": 1,
+      "score": 6,
+      "ts": "2025-09-29T10:42:41.492299",
+      "student": "student1"
+    }
+  ]
+}

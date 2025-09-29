@@ -1,0 +1,72 @@
+{
+  "chapters": [
+    {
+      "name": "Photosynthesis",
+      "sections": [
+        {"id": 1, "title": "Introduction", "text": "Photosynthesis is the process by which green plants use sunlight to synthesize foods from carbon dioxide and water. It generally involves the green pigment chlorophyll."},
+        {"id": 2, "title": "Where It Occurs", "text": "Photosynthesis takes place in the chloroplasts of plant cells, mainly in the leaves."},
+        {"id": 3, "title": "Equation", "text": "The simplified equation for photosynthesis is: 6CO2 + 6H2O + light energy -> C6H12O6 + 6O2."}
+      ],
+      "qa": [
+        {"q":"What is photosynthesis?","a":"Photosynthesis is the process by which green plants make food using sunlight, carbon dioxide and water."},
+        {"q":"Where does photosynthesis occur?","a":"Photosynthesis occurs in the chloroplasts of plant cells, especially in the leaves."},
+        {"q":"Write the photosynthesis equation.","a":"6CO2 + 6H2O + light energy -> C6H12O6 + 6O2."}
+      ],
+      "quizzes": [
+        {"id":1,"q":"Photosynthesis occurs in which cell organelle?","opts":["Mitochondria","Chloroplasts","Ribosomes","Nucleus"],"ans":2},
+        {"id":2,"q":"Which pigment is essential for photosynthesis?","opts":["Hemoglobin","Chlorophyll","Keratin","Melanin"],"ans":2}
+      ]
+    },
+    {
+      "name": "Cell Structure",
+      "sections": [
+        {"id": 4, "title": "Introduction to Cells", "text": "Cells are the basic structural and functional units of living organisms. They can be prokaryotic or eukaryotic."},
+        {"id": 5, "title": "Cell Membrane", "text": "The cell membrane is a selectively permeable barrier that surrounds the cell, controlling the movement of substances in and out."},
+        {"id": 6, "title": "Nucleus", "text": "The nucleus contains the cell's genetic material (DNA) and controls cellular activities."}
+      ],
+      "qa": [
+        {"q":"What is a cell?","a":"A cell is the basic structural and functional unit of living organisms."},
+        {"q":"What is the function of the cell membrane?","a":"The cell membrane controls the movement of substances in and out of the cell."},
+        {"q":"What does the nucleus contain?","a":"The nucleus contains the cell's genetic material, DNA."}
+      ],
+      "quizzes": [
+        {"id":3,"q":"Which organelle contains DNA?","opts":["Mitochondria","Ribosomes","Nucleus","Vacuole"],"ans":3},
+        {"id":4,"q":"Cells are classified as prokaryotic or what?","opts":["Eukaryotic","Autotrophic","Heterotrophic","Photosynthetic"],"ans":1}
+      ]
+    },
+    {
+      "name": "Respiration",
+      "sections": [
+        {"id": 7, "title": "Introduction", "text": "Respiration is the process by which cells break down glucose to release energy in the form of ATP."},
+        {"id": 8, "title": "Aerobic Respiration", "text": "Aerobic respiration requires oxygen and produces carbon dioxide and water as byproducts."},
+        {"id": 9, "title": "Anaerobic Respiration", "text": "Anaerobic respiration occurs without oxygen and produces lactic acid or ethanol."}
+      ],
+      "qa": [
+        {"q":"What is respiration?","a":"Respiration is the process by which cells break down glucose to release energy."},
+        {"q":"What is aerobic respiration?","a":"Aerobic respiration requires oxygen and produces CO2 and water."},
+        {"q":"What is anaerobic respiration?","a":"Anaerobic respiration occurs without oxygen, producing lactic acid or ethanol."}
+      ],
+      "quizzes": [
+        {"id":5,"q":"Respiration releases energy in the form of?","opts":["ADP","ATP","DNA","RNA"],"ans":2},
+        {"id":6,"q":"Anaerobic respiration produces?","opts":["Oxygen","Carbon dioxide","Lactic acid","Water"],"ans":3}
+      ]
+    },
+    {
+      "name": "Human Digestive System",
+      "sections": [
+        {"id": 10, "title": "Introduction", "text": "The digestive system breaks down food into nutrients that can be absorbed by the body."},
+        {"id": 11, "title": "Main Organs", "text": "Key organs include the mouth, esophagus, stomach, small intestine, large intestine, and rectum."},
+        {"id": 12, "title": "Enzymes", "text": "Digestive enzymes like amylase, protease, and lipase help break down carbohydrates, proteins, and fats."}
+      ],
+      "qa": [
+        {"q":"What is the function of the digestive system?","a":"The digestive system breaks down food into absorbable nutrients."},
+        {"q":"Name the main organs of the digestive system.","a":"Mouth, esophagus, stomach, small intestine, large intestine, rectum."},
+        {"q":"What do digestive enzymes do?","a":"Digestive enzymes break down carbohydrates, proteins, and fats."}
+      ],
+      "quizzes": [
+        {"id":7,"q":"Where does digestion begin?","opts":["Stomach","Mouth","Small intestine","Large intestine"],"ans":2},
+        {"id":8,"q":"Which enzyme breaks down proteins?","opts":["Amylase","Protease","Lipase","Pepsin"],"ans":2}
+      ]
+    }
+  ]
+}

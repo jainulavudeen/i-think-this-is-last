@@ -1,0 +1,25 @@
+{% extends "layout.html" %}
+{% block content %}
+<div class="card">
+    {% if score is not none %}
+    <h3>{{ ui.quiz_result }}</h3>
+    <p>{{ ui.your_score }} <b>{{ score }} / {{ total }}</b></p>
+    <p><a href='/quiz'>{{ ui.take_again }}</a> | <a href='/'>{{ ui.home }}</a></p>
+    {% else %}
+    <h3>{{ ui.take_quiz }}</h3>
+    <form method='post'>
+        {% for q in quizzes %}
+        <div style='margin-bottom: 25px; padding: 20px; background: #f8fafc; border-radius: 8px; border: 1px solid #e2e8f0;'>
+            <b style='font-size: 18px; color: #2d3748;'>{{ loop.index }}. {{ q['question'] }}</b><br><br>
+            {% for opt in q['opts'] %}
+            <label style='display: block; margin-bottom: 8px; cursor: pointer;'>
+                <input type='radio' name='ans_{{ q['id'] }}' value='{{ loop.index }}' style='margin-right: 10px;' required/> {{ opt }}
+            </label>
+            {% endfor %}
+        </div>
+        {% endfor %}
+        <button type='submit'>{{ ui.submit_quiz }}</button>
+    </form>
+    {% endif %}
+</div>
+{% endblock %}

@@ -1,0 +1,23 @@
+{% extends "layout.html" %}
+{% block content %}
+<div class="card">
+    <h3>{{ ui.ai_tutor }}</h3>
+    <form method="post">
+      <label for="question">{{ ui.ask_question }}</label>
+      <input id="question" name="question" type="text" autofocus placeholder="{{ ui.placeholder }}"/>
+      <button type="submit">{{ ui.ask_button }}</button>
+    </form>
+    <p class="small">{{ ui.tip }}</p>
+</div>
+{% if answer %}
+<div class="card">
+    <h3>{{ ui.your_question }}</h3>
+    <p><b>{{ question }}</b></p>
+    <h3>{{ ui.answer }}</h3>
+    <div style="background: #f0f9ff; padding: 15px; border-left: 4px solid #3b82f6; border-radius: 0 8px 8px 0;">
+        {{ answer }}
+    </div>
+    <p><a href='/ask' class="small">{{ ui.ask_another }}</a></p>
+</div>
+{% endif %}
+{% endblock %}
